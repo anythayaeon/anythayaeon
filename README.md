@@ -31,7 +31,7 @@ class AnindyaAthaya:
 
 ## 🛠 Tech Stack
 ```
-OS        : [Windows / Linux]
+OS        : Windows
 Editor    : VSCode
 Tools     : Git, Jupyter, Google Colab
 Framework : Scikit-Learn, Pandas, NumPy
@@ -41,4 +41,4 @@ Framework : Scikit-Learn, Pandas, NumPy
 - LinkedIn : [anindya-athaya](https://www.linkedin.com/in/anindya-athaya)
 - Location : Bandung/Surakarta, Indonesia
 
-> "[motto singkatmu sendiri]"
+
